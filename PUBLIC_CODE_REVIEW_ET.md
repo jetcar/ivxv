@@ -1,7 +1,7 @@
 # IVXV avaliku lähtekoodi sõltumatu ülevaade
 
-**Kuupäev:** 2026-11-27  
-**Üle vaadatud lähtekoodi seis:** haru `published`, commit `2785872f84dffb56bbecc41b096a7ee0f2876e64` (`KOV2025:`).  
+**Kuupäev:** 2026-11-27
+**Üle vaadatud lähtekoodi seis:** haru `published`, commit `2785872f84dffb56bbecc41b096a7ee0f2876e64` (`KOV2025:`).
 **Meetod:** avalikult kättesaadava lähtekoodi staatiline ülevaatus. Kolmandate osapoolte auditiraporteid tõendusmaterjalina ei kasutatud. Teste ega järke ei käivitatud.
 
 ## Ulatus
